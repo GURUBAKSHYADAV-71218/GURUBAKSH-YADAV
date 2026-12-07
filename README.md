@@ -1,228 +1,295 @@
+&#x20;\<div align="center">
 
-<div align="center">
+\<img src="./hero.svg" alt="Gurubaksh Yadav — Software Engineering Student" width="100%" />
 
-<img src="./hero.svg" alt="Gurubaksh Yadav — Software Engineering Student" width="100%" />
+\<br />\<br />
 
-<br /><br />
+\<a href="#about">About\</a>  · 
+\<a href="#tech-stack">Tech Stack\</a>  · 
+\<a href="#projects">Projects\</a>  · 
+\<a href="#certifications">Certifications\</a>  · 
+\<a href="#learning">Learning\</a>  · 
+\<a href="#connect">Connect\</a>
 
-<a href="#about">About</a> &nbsp;·&nbsp;
-<a href="#stack">Stack</a> &nbsp;·&nbsp;
-<a href="#projects">Projects</a> &nbsp;·&nbsp;
-<a href="#certifications">Certifications</a> &nbsp;·&nbsp;
-<a href="#currently-learning">Currently Learning</a> &nbsp;·&nbsp;
-<a href="#connect">Connect</a>
+\</div>
 
-</div>
+---
 
-<br />
+\<h2 align="center" id="about">About Me\</h2>
 
-<h2 align="center" id="about">About</h2>
-<p align="center">
-I'm a Software Engineering student passionate about building <b>scalable web applications</b>, <b>data engineering</b> and <b>cloud infrastructure</b>.
-<br />
-I enjoy building practical systems, working with data, designing backend logic and exploring cloud technologies,
-<br />
-turning ideas into usable products while continuously sharpening my engineering skills.
-</p>
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <h3>SOFTWARE</h3>
-      <sub>Full-stack web applications<br />and backend logic</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>DATA</h3>
-      <sub>Analytics, SQL<br />and dashboards</sub>
-    </td>
-    <td align="center" width="33%">
-      <h3>CLOUD</h3>
-      <sub>AWS, Git<br />and DevOps foundations</sub>
-    </td>
-  </tr>
-</table>
+\<div align="center">
 
-<br />
+I'm a Software Engineering student focused on building practical, scalable software.
 
-<h2 align="center" id="stack">Stack</h2>
-<table align="center">
-  <tr>
-    <td align="right" width="22%"><b>LANGUAGES</b></td>
-    <td><code>Python</code> · <code>C++</code> · <code>C</code> · <code>JavaScript</code> · <code>Java</code> · <code>Dart</code></td>
-  </tr>
-  <tr>
-    <td align="right"><b>WEB</b></td>
-    <td><code>Next.js</code> · <code>React</code> · <code>Node.js</code> · <code>MongoDB</code> · <code>HTML</code> · <code>CSS</code></td>
-  </tr>
-  <tr>
-    <td align="right"><b>DATA</b></td>
-    <td><code>SQL</code> · <code>Power BI</code> · <code>Tableau</code></td>
-  </tr>
-  <tr>
-    <td align="right"><b>CLOUD / DEVOPS</b></td>
-    <td><code>AWS</code> · <code>Git</code> · <code>GitHub</code></td>
-  </tr>
-</table>
-<br />
+I enjoy developing full-stack applications, engineering data-driven systems, and exploring cloud infrastructure.
 
-<h2 align="center" id="projects">Projects</h2>
+My approach is simple: **turn ideas into useful products through thoughtful engineering.**
 
-<p align="center"><sub>Selected work — built, deployed and live.</sub></p>
+\<br />
 
-<table>
-  <tr>
-    <td valign="top">
+\<img src="[https://img.shields.io/badge/Software_Engineering-0D1117?style=flat-square&logo=code&logoColor=10B981](https://img.shields.io/badge/Software_Engineering-0D1117?style=flat-square\&logo=code\&logoColor=10B981)" />
+\<img src="[https://img.shields.io/badge/Data_Engineering-0D1117?style=flat-square&logo=databricks&logoColor=10B981](https://img.shields.io/badge/Data_Engineering-0D1117?style=flat-square\&logo=databricks\&logoColor=10B981)" />
+\<img src="[https://img.shields.io/badge/Cloud\_%26_DevOps-0D1117?style=flat-square&logo=amazonaws&logoColor=10B981](https://img.shields.io/badge/Cloud_%26_DevOps-0D1117?style=flat-square\&logo=amazonaws\&logoColor=10B981)" />
 
-<img src="https://img.shields.io/badge/FEATURED-F59E0B?style=flat-square&labelColor=0D1117" alt="Featured" /> <img src="https://img.shields.io/badge/01-10B981?style=flat-square&labelColor=0D1117" alt="01" />
+\</div>
 
-<h3>GitPulse</h3>
+\<br />
 
-<b><i>Engineering Health, At a Glance.</i></b>
-GitPulse analyzes software projects and public GitHub repositories across dependency health, security, maintenance, repository activity, contributor concentration, testing, and documentation, and produces an explainable Engineering Health Score with prioritized recommendations.
+\<h2 align="center" id="tech-stack">Tech Stack\</h2>
 
-```text
-Repository  ──▶  7 health signals  ──▶  Engineering Health Score  ──▶  Prioritized recommendations
-```
+\<div align="center">
 
-<sub><b>Context:</b> Developer tooling · Software × Data · Live on Vercel</sub>
+### Languages
 
-<br /><br />
-<a href="https://gitpulse-live.vercel.app/"><img src="https://img.shields.io/badge/LIVE_PROJECT-OPEN_GITPULSE-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Open GitPulse live project" /></a>
+\<img src="[https://skillicons.dev/icons?i=python,cpp,c,js,java,dart&theme=dark](https://skillicons.dev/icons?i=python,cpp,c,js,java,dart\&theme=dark)" />
 
-<br />
+### Web Development
 
-    </td>
-  </tr>
-</table>
+\<img src="[https://skillicons.dev/icons?i=nextjs,react,nodejs,mongodb,html,css&theme=dark](https://skillicons.dev/icons?i=nextjs,react,nodejs,mongodb,html,css\&theme=dark)" />
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
+### Data & Analytics
 
-<img src="https://img.shields.io/badge/02-10B981?style=flat-square&labelColor=0D1117" alt="02" />
+\<img src="[https://skillicons.dev/icons?i=mysql&theme=dark](https://skillicons.dev/icons?i=mysql\&theme=dark)" />
 
-<h3>FriendForDoc</h3>
+\<img src="[https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge&logo=powerbi&logoColor=F2C811](https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge\&logo=powerbi\&logoColor=F2C811)" />
+\<img src="[https://img.shields.io/badge/Tableau-0D1117?style=for-the-badge&logo=tableau&logoColor=E97627](https://img.shields.io/badge/Tableau-0D1117?style=for-the-badge\&logo=tableau\&logoColor=E97627)" />
 
-<b><i>Prepare smarter. Navigate the paperwork.</i></b>
-FriendForDoc is a student-focused web platform designed to simplify the process of discovering and preparing for examinations, application forms, counselling processes, scholarships, recruitment opportunities and related documentation.
+### Cloud & Development Tools
 
-<sub><b>Context:</b> Student-focused web platform · Live on Vercel</sub>
+\<img src="[https://skillicons.dev/icons?i=aws,git,github,linux,vscode&theme=dark](https://skillicons.dev/icons?i=aws,git,github,linux,vscode\&theme=dark)" />
 
-<br /><br />
-<a href="https://friendfordoc.vercel.app/"><img src="https://img.shields.io/badge/LIVE_PROJECT-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Open FriendForDoc live project" /></a>
+\</div>
 
-    </td>
-    <td valign="top" width="50%">
+\<br />
 
-<img src="https://img.shields.io/badge/03-10B981?style=flat-square&labelColor=0D1117" alt="03" />
+\<h2 align="center" id="projects">Selected Projects\</h2>
 
-<h3>PayLense</h3>
+\<p align="center">
+\<sub>Building practical solutions across developer tooling, web applications, analytics, and cloud-oriented systems.\</sub>
+\</p>
 
-<b><i>From offer letter to bank account.</i></b>
-PayLense is a salary transparency web application for India. It explains the gap between the number on an offer letter and the number that actually lands in a bank account.
+\<table>
+\<tr>
+\<td width="100%">
 
-<sub><b>Context:</b> Salary transparency for India · Live on Vercel</sub>
+### 01 · GitPulse
 
-<br /><br />
+**Engineering Health, At a Glance.**
 
-<a href="https://paylense-analytics.vercel.app/"><img src="https://img.shields.io/badge/LIVE_PROJECT-059669?style=for-the-badge&logo=vercel&logoColor=white" alt="Open PayLense live project" /></a>
+A developer tool that analyzes public GitHub repositories across seven engineering health signals, producing an explainable Engineering Health Score and prioritized recommendations.
 
-    </td>
-  </tr>
-</table>
-<table>
-  <tr>
-    <td valign="top">
+- Repository health analysis
+- Dependency and maintenance insights
+- Testing, documentation and activity signals
+- Prioritized improvement recommendations
 
-<img src="https://img.shields.io/badge/04-10B981?style=flat-square&labelColor=0D1117" alt="04" />
+\<sub>Next.js · React · Software Analytics · Developer Tooling\</sub>
 
-<h3>Healthcare Analytics Web App</h3>
+\<br />
 
-<b><i>From heart-health indicators to actionable insight.</i></b>
+\<a href="[https://gitpulse-live.vercel.app/](https://gitpulse-live.vercel.app/)">
+\<img src="[https://img.shields.io/badge/EXPLORE_GITPULSE-10B981?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE_GITPULSE-10B981?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+\</a>
 
-A data analytics project that analyzes heart-health indicators to predict potential risks and provide actionable health insights.
+\</td>
+\</tr>
 
-<sub><b>Context:</b> Data analytics · Web app UI design in Figma</sub>
+\<tr>
+\<td>
 
-<br /><br />
-<a href="https://www.figma.com/design/X4jj7I1V5OJ2Cymggw00zu/Healthcare-Analytics-Web-App-UI"><img src="https://img.shields.io/badge/VIEW_ON_FIGMA-B45309?style=for-the-badge&logo=figma&logoColor=white" alt="View Healthcare Analytics Web App UI on Figma" /></a>
+### 02 · AUDIT
 
-    </td>
-  </tr>
-</table>
+**Understand what's slowing your website down.**
 
-<br />
+A web performance analysis tool designed to help developers diagnose website performance issues through detailed insights into page resources, scripts, caching, and loading behavior.
 
-<h2 align="center" id="certifications">Certifications</h2>
-<table align="center">
-  <tr>
-    <td align="center" valign="top" width="33%">
-      <sub>AMAZON WEB SERVICES</sub>
-      <h4>AWS Cloud<br />Practitioner</h4>
-      <sub>Cloud foundations</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <sub>AMAZON WEB SERVICES</sub>
-      <h4>AWS Data Engineer<br />– Associate</h4>
-      <sub>Data engineering on AWS</sub>
-    </td>
-    <td align="center" valign="top" width="33%">
-      <sub>RED HAT TRAINING</sub>
-      <h4>Getting Started with<br />Linux Fundamentals</h4>
-      <sub>RH104 - RHA · Ver. 9.1</sub>
-    </td>
-  </tr>
-</table>
-<br />
+- Page performance diagnosis
+- Image, JavaScript and CSS analysis
+- Resource and waterfall insights
+- Caching analysis and SSRF protection
 
-<h2 align="center" id="currently-learning">Currently Learning</h2>
+\<sub>Next.js · Playwright · Chromium · Web Performance\</sub>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IN_PROGRESS-F59E0B?style=flat-square&labelColor=0D1117" alt="In progress" />
-</p>
+\<br />
 
-<table align="center">
-  <tr>
-    <td align="center"><b>AWS</b></td>
-    <td align="center"><b>Cloud<br />Infrastructure</b></td>
-    <td align="center"><b>DevOps</b></td>
-    <td align="center"><b>Terraform</b></td>
-    <td align="center"><b>CI/CD</b></td>
-  </tr>
-</table>
-<p align="center"><sub>Actively learning — building depth one project at a time.</sub></p>
+\<a href="[https://audit-five-wine.vercel.app/](https://audit-five-wine.vercel.app/)"> \<img src="[https://img.shields.io/badge/EXPLORE_AUDIT-10B981?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE_AUDIT-10B981?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
 
-<br />
+\</td> \</tr>
 
+\<tr> \<td>
 
-<h2 align="center" id="connect">Connect</h2>
+### 03 · SANROH
 
-<h3 align="center">Let's build something useful.</h3>
-<table align="center">
-  <tr>
-    <td align="center" width="25%">
-      <a href="https://github.com/GURUBAKSHYADAV-71218"><b>GitHub</b></a>
-      <br /><sub>Code &amp; projects</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://www.linkedin.com/in/gurubakshyadav/"><b>LinkedIn</b></a>
-      <br /><sub>Professional profile</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="https://leetcode.com/u/gurubakshyadav/"><b>LeetCode</b></a>
-      <br /><sub>Problem solving</sub>
-    </td>
-    <td align="center" width="25%">
-      <a href="mailto:gurubakshyadav71218@gmail.com"><b>Email</b></a>
-      <br /><sub>Get in touch</sub>
-    </td>
-  </tr>
-</table>
-<br />
+**Self-Healing Machines — Predictive Maintenance Intelligence.**
 
-<div align="center">
+An industrial intelligence prototype focused on predictive maintenance, machine health monitoring, remaining useful life estimation, and maintenance planning.
 
-<sub>Built with curiosity • shipped with  code.</sub>
+- Machine health monitoring
+- Predictive maintenance insights
+- Remaining Useful Life (RUL) estimation
+- Asset life and maintenance planning
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:0D1117&height=100&section=footer" alt="" width="100%" />
+\<sub>Python · Machine Learning · Predictive Analytics · Streamlit\</sub>
 
-</div>
+\</td> \</tr>
+
+\<tr> \<td>
+
+### 04 · FriendForDoc
+
+**Prepare smarter. Navigate the paperwork.**
+
+A student-focused platform designed to simplify the discovery and preparation of examinations, application forms, counselling processes, scholarships, recruitment opportunities, and documentation.
+
+- Opportunity and form discovery
+- Examination and application guidance
+- Documentation preparation
+- Student-focused information platform
+
+\<sub>Next.js · React · Web Development\</sub>
+
+\<br />
+
+\<a href="[https://friendfordoc.vercel.app/](https://friendfordoc.vercel.app/)">
+\<img src="[https://img.shields.io/badge/EXPLORE_FRIENDFORDOC-10B981?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE_FRIENDFORDOC-10B981?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+\</a>
+
+\</td>
+\</tr>
+
+\<tr>
+\<td>
+
+### 05 · PayLense
+
+**From offer letter to bank account.**
+
+A salary transparency application built around helping users understand the difference between offered compensation and actual take-home salary in India.
+
+- Salary structure insights
+- Compensation breakdown
+- Take-home salary understanding
+
+\<sub>Next.js · Web Development · Financial Analytics\</sub>
+
+\<br />
+
+\<a href="[https://paylense-analytics.vercel.app/](https://paylense-analytics.vercel.app/)"> \<img src="[https://img.shields.io/badge/EXPLORE_PAYLENSE-10B981?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/EXPLORE_PAYLENSE-10B981?style=for-the-badge\&logo=vercel\&logoColor=white)" /> \</a>
+
+\</td> \</tr>
+
+\<tr> \<td>
+
+### 06 · Healthcare Analytics Web App
+
+**From heart-health indicators to actionable insight.**
+
+A healthcare analytics project exploring heart-health indicators, potential risk prediction, and data-driven insights through a designed web application interface.
+
+\<sub>Data Analytics · Machine Learning · Figma\</sub>
+
+\<br />
+
+\<a href="[https://www.figma.com/design/X4jj7I1V5OJ2Cymggw00zu/Healthcare-Analytics-Web-App-UI](https://www.figma.com/design/X4jj7I1V5OJ2Cymggw00zu/Healthcare-Analytics-Web-App-UI)"> \<img src="[https://img.shields.io/badge/VIEW_DESIGN-](https://img.shields.io/badge/VIEW_DESIGN-) B45309?style=for-the-badge&logo=figma&logoColor=white" /> \</a>
+
+\</td> \</tr> \</table>
+
+\<br />
+
+\<h2 align="center" id="certifications">Certifications\</h2>
+
+\<div align="center">
+
+\<table>
+\<tr>
+\<td align="center" width="33%">
+
+\<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=FF9900)" />
+
+**AWS Cloud Practitioner**
+
+\<sub>Cloud fundamentals and core AWS services\</sub>
+
+\</td> \<td align="center" width="33%">
+
+\<img src="[https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=FF9900](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazonaws\&logoColor=FF9900)" />
+
+**AWS Data Engineer – Associate**
+
+\<sub>Data engineering on AWS\</sub>
+
+\</td>
+\<td align="center" width="33%">
+
+\<img src="[https://img.shields.io/badge/RED_HAT-EE0000?style=for-the-badge&logo=redhat&logoColor=white](https://img.shields.io/badge/RED_HAT-EE0000?style=for-the-badge\&logo=redhat\&logoColor=white)" />
+
+**Linux Fundamentals**
+
+\<sub>Getting Started with Linux Fundamentals · RH104 · Ver. 9.1\</sub>
+
+\</td>
+\</tr>
+\</table>
+
+\</div>
+
+\<br />
+
+\<h2 align="center" id="learning">Currently Learning\</h2>
+
+\<div align="center">
+
+\<img src="[https://img.shields.io/badge/IN_PROGRESS-10B981?style=flat-square&labelColor=0D1117](https://img.shields.io/badge/IN_PROGRESS-10B981?style=flat-square\&labelColor=0D1117)" />
+
+\<br />\<br />
+
+\<img src="[https://skillicons.dev/icons?i=aws,linux,docker,terraform&theme=dark](https://skillicons.dev/icons?i=aws,linux,docker,terraform\&theme=dark)" />
+
+\<br />\<br />
+
+\<img src="[https://img.shields.io/badge/Cloud_Infrastructure-0D1117?style=flat-square&logo=amazonaws&logoColor=FF9900](https://img.shields.io/badge/Cloud_Infrastructure-0D1117?style=flat-square\&logo=amazonaws\&logoColor=FF9900)" />
+\<img src="[https://img.shields.io/badge/DevOps-0D1117?style=flat-square&logo=docker&logoColor=2496ED](https://img.shields.io/badge/DevOps-0D1117?style=flat-square\&logo=docker\&logoColor=2496ED)" />
+\<img src="[https://img.shields.io/badge/Terraform-0D1117?style=flat-square&logo=terraform&logoColor=844FBA](https://img.shields.io/badge/Terraform-0D1117?style=flat-square\&logo=terraform\&logoColor=844FBA)" />
+\<img src="[https://img.shields.io/badge/CI%2FCD-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF](https://img.shields.io/badge/CI%2FCD-0D1117?style=flat-square\&logo=githubactions\&logoColor=2088FF)" />
+
+\<br />\<br />
+
+\<sub>Building deeper expertise in cloud infrastructure, automation, and reliable software delivery.\</sub>
+
+\</div>
+
+\<br />
+
+\<h2 align="center" id="connect">Connect\</h2>
+
+\<div align="center">
+
+### Let's build something useful.
+
+\<br />
+
+\<a href="[https://github.com/GURUBAKSHYADAV-71218](https://github.com/GURUBAKSHYADAV-71218)">
+\<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+\&nbsp;
+\<a href="[https://www.linkedin.com/in/gurubakshyadav/](https://www.linkedin.com/in/gurubakshyadav/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge\&logo=linkedin\&logoColor=0A66C2)" />
+\</a>
+\&nbsp;
+\<a href="[https://leetcode.com/u/gurubakshyadav/](https://leetcode.com/u/gurubakshyadav/)">
+\<img src="[https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge\&logo=leetcode\&logoColor=FFA116)" />
+\</a>
+\&nbsp;
+\<a href="mailto\:gurubakshyadav71218\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335](https://img.shields.io/badge/Email-0D1117?style=for-the-badge\&logo=gmail\&logoColor=EA4335)" />
+\</a>
+
+\<br />\<br />
+
+\<sub>Curiosity-driven. Engineering-focused. Always building.\</sub>
+
+\<br />\<br />
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:10B981,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:10B981,100:0D1117\&height=100\&section=footer)" alt="" width="100%" />
+
+\</div>
